@@ -1,0 +1,398 @@
+/* Omada SDN Competitive Intelligence Console — Deep Navy Top Bar (#0f172a) + Omada Emerald (#00a870) */
+:root,
+[data-theme='light'],
+[data-theme='dark'],
+.dark {
+  --omada-topbar-bg: #0f172a;
+  --omada-emu-topbar-bg: #0f172a;
+  --omada-topbar-text: #ffffff;
+}
+
+[data-theme='light'] {
+  --omada-brand: #00a870;
+  --omada-brand-text: #00a870;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--omada-bg-page);
+  color: var(--omada-text-primary);
+  font-family:
+    'Manrope',
+    -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Hiragino Sans GB',
+    'Microsoft YaHei',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Override any hardcoded inline gradient header inside SAppShell to enforce #0f172a deep navy top bar */
+header[style*='linear-gradient'],
+header[class*='topbar'],
+.omada-app-shell-header {
+  background: #0f172a !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.research-shell-main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px 24px 48px;
+}
+
+.research-section {
+  scroll-margin-top: 72px;
+  margin-bottom: 20px;
+}
+
+.research-section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.research-section-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--omada-text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.research-section-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--omada-text-secondary);
+}
+
+.kpi-meta-accent {
+  font-size: 12px;
+  color: var(--omada-text-secondary);
+  line-height: 1.45;
+}
+
+/* Milestone Timeline Strip */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--omada-border-divider);
+}
+
+@media (max-width: 1024px) {
+  .timeline-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .timeline-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.timeline-step {
+  padding: 10px 12px;
+  border-radius: 6px;
+  background-color: var(--omada-bg-field);
+  border: 1px solid var(--omada-border-divider);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.timeline-step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.timeline-date {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--omada-brand-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.timeline-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--omada-text-primary);
+  line-height: 1.4;
+}
+
+.timeline-detail {
+  font-size: 12px;
+  color: var(--omada-text-secondary);
+  line-height: 1.5;
+}
+
+/* Pros vs Cons Board */
+.procon-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.procon-item {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background-color: var(--omada-bg-field);
+  border: 1px solid var(--omada-border-divider);
+  border-left: 3px solid var(--omada-brand);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.procon-item--con {
+  border-left-color: #f97316;
+}
+
+.procon-item:hover {
+  border-color: var(--omada-border-strong);
+  border-left-color: var(--omada-brand);
+}
+
+.procon-item--con:hover {
+  border-left-color: #ef4444;
+}
+
+.procon-item-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.procon-item-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--omada-text-primary);
+  line-height: 1.45;
+}
+
+.procon-item-desc {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--omada-text-secondary);
+  line-height: 1.65;
+}
+
+.procon-item-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--omada-border-divider);
+}
+
+.procon-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Filter Toolbar */
+.quote-filter-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.quote-filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.quote-filter-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--omada-text-secondary);
+}
+
+/* Verbatim Quote Cards */
+.quote-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-card-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 12px;
+}
+
+.quote-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.quote-card-badges-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.quote-date {
+  font-size: 12px;
+  color: var(--omada-text-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+
+.quote-author-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quote-author-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.quote-author-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--omada-text-primary);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.quote-author-role {
+  font-size: 12px;
+  color: var(--omada-text-secondary);
+}
+
+.quote-blockquote {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background-color: var(--omada-bg-field);
+  border-left: 3px solid var(--omada-brand);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--omada-text-primary);
+  font-style: italic;
+}
+
+.quote-blockquote--concern {
+  border-left-color: #f97316;
+}
+
+.quote-blockquote--neutral {
+  border-left-color: #0284c7;
+}
+
+.quote-summary-zh {
+  padding: 10px 12px;
+  border-radius: 6px;
+  background-color: var(--omada-brand-bg-subtlest);
+  border: 1px solid var(--omada-border-divider);
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--omada-text-primary);
+}
+
+.quote-summary-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--omada-brand-text);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-right: 6px;
+}
+
+.quote-card-footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--omada-border-divider);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.quote-tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.quote-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.matrix-cell-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--omada-text-primary);
+}
+
+.matrix-cell-muted {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--omada-text-secondary);
+}
+
+.drawer-section-block {
+  margin-bottom: 16px;
+}
+
+.drawer-section-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--omada-text-secondary);
+  margin-bottom: 6px;
+}
+
+.footer-disclaimer {
+  margin-top: 24px;
+  padding: 14px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--omada-border-divider);
+  background-color: var(--omada-bg-surface);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--omada-text-secondary);
+}

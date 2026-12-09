@@ -1,0 +1,27 @@
+{
+  "name": "unifi-protect-8-sentiment",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit -p tsconfig.app.json",
+    "verify:omada": "node /Users/chenyuanquan/.gemini/config/skills/omada-ui-kit/scripts/verify-demo.mjs src/App.tsx",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "deploy:pages": "wrangler pages deploy dist --project-name=unifi-protect-8-sentiment --branch=main"
+  },
+  "dependencies": {
+    "@chenyqthu/omada-ui-kit": "0.7.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.0",
+    "wrangler": "^4.172.1"
+  }
+}
