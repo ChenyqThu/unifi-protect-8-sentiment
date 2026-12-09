@@ -1,5 +1,9 @@
 # UniFi Protect 8.0 × UniFi Access 全球社区舆情调研分析控制台
 
+- **线上访问地址（Cloudflare Pages）**: https://unifi-protect-8-sentiment.pages.dev
+- **部署预览快照**: https://8e3b15c4.unifi-protect-8-sentiment.pages.dev
+- **源码仓库（GitHub）**: https://github.com/ChenyqThu/unifi-protect-8-sentiment
+
 基于 **Vite + React 19 + TypeScript + `@chenyqthu/omada-ui-kit@0.7.1`** 构建的纯静态企业级单页调研分析网站，系统汇总并可视化呈现 Ubiquiti 2026-12-02 预告 **UniFi Protect 8.0 合并 UniFi Access** 后，来自 Reddit（`r/Ubiquiti`、`r/UnifiProtect`）、UniFi 官方社区（`community.ui.com`）、官方博客（`blog.ui.com`）与 YouTube（InsideWire）的全球社区真实反馈、正反观点对比与架构演进矩阵。
 
 ## 核心页面模块
